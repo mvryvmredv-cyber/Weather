@@ -1,0 +1,66 @@
+@media screen and (min-width: 0px) and (max-width: 576px) {
+  .container {
+    width: 100%;
+  }
+  .email-container-social-media {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+
+  .contact-section-email-social-icons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+
+  .map-details {
+    max-width: 320px;
+    height: 400px;
+    background-color: #262936;
+    border-radius: 20px;
+  }
+  .map-holder {
+    max-width: 320px;
+    height: 240px;
+    padding-inline: 10px;
+    padding-top: 10px;
+    border-radius: 20px;
+  }
+
+  .phone-email {
+    display: flex;
+    flex-direction: column;
+    padding-left: 0;
+    margin-left: 0;
+  }
+  .email {
+    padding-right: 50px !important;
+    margin: 0px !important;
+  }
+  .phone {
+    padding-right: 145px !important;
+    margin: 0px !important;
+    padding-block: 10px !important;
+  }
+  .address {
+    padding-inline: 0px !important;
+    padding-top: 10px !important;
+    padding-bottom: 0px !important;
+    margin: 0px !important;
+  }
+
+  .address-icon {
+    padding-top: 15px !important;
+  }
+  .address {
+    padding-left: 15px !important;
+  }
+
+  .nav-link:hover {
+    border: 2px solid #009ad8 !important;
+    color: #009ad8 !important;
+  }
+}

@@ -1,0 +1,172 @@
+
+.weather-info {
+  background-image: url(../images/banner.png);
+  background-repeat: no-repeat;
+  min-height: 100vh;
+}
+
+.navbar-toggler-icon {
+  background-color: #393c48;
+}
+
+.container {
+  width: 1150px;
+}
+
+.logo {
+  width: 65px;
+  padding: 0;
+}
+.navbar-brand {
+  font-size: 15px;
+}
+.slogan {
+  font-size: 10px;
+}
+
+.nav-link {
+  color: white;
+  padding-block: 0px;
+  margin-inline: 5px;
+  border: 2px solid transparent;
+  border-radius: 50px;
+  font-size: 12px;
+}
+.home-link {
+  color: #009ad8;
+  border: 2px solid #009ad8;
+  border-radius: 50px;
+  margin-inline: 3px;
+
+  font-size: 12px;
+}
+
+.nav-link:hover {
+  border: 2px solid #009ad8;
+  color: #009ad8;
+}
+.nav-link:focus {
+  border: 2px solid white;
+  color: white;
+}
+
+.subscribe-input {
+  background-color: #1e202b !important;
+}
+
+.card-1,
+.card-3 {
+  background-color: #323544;
+}
+.card-2 {
+  background-color: #262936;
+}
+
+.cardTitle-1,
+.cardTitle-3 {
+  background-color: #2d303d;
+}
+.cardTitle-2 {
+  background-color: #222530;
+}
+
+.form-control::placeholder {
+  color: white;
+}
+.form-control {
+  background-color: #262936;
+}
+.form-control:focus {
+  background-color: #262936;
+}
+
+button {
+  background-color: #009ad8;
+}
+
+.img2 {
+  width: 40px;
+}
+
+.row {
+  border-radius: 10px;
+  overflow: hidden;
+}
+.mainTemp {
+  font-size: 90px;
+}
+
+.email-input {
+  width: 750px;
+}
+.social-icons {
+  padding-right: 100px;
+}
+.social-icon {
+  font-size: 20px;
+}
+
+.icon {
+  color: #009ad8;
+  background-color: #1e202b;
+
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  transition: all 200ms ease-in;
+}
+.icon:hover {
+  background-color: #009ad8;
+  color: white;
+}
+
+.contact-section {
+  background-color: #1e202b;
+}
+.contact-input {
+  border: solid 2px #393c48;
+}
+.contact-input:hover {
+  border: solid 2px #009ad8;
+}
+.contact-input:focus {
+  border: solid 2px #009ad8;
+}
+.contact-input::placeholder {
+  color: grey;
+}
+.btn-contact {
+  background-color: #009ad8;
+  color: white;
+}
+
+.map-details {
+  width: 445px;
+  height: 337px;
+  background-color: #262936;
+  border-radius: 20px;
+}
+.map-holder {
+  width: 445px;
+  height: 240px;
+  padding-inline: 10px;
+  padding-top: 10px;
+  border-radius: 20px;
+}
+.detail-icons {
+  color: #009ad8;
+}
+
+.navbar {
+  background-color: #1e202b;
+}
+footer {
+  background-color: #262936;
+}
+
+.breadcrumb-section {
+  background-color: #1e202b;
+}
+.breadcrumb-navigator {
+  background-color: #262936;
+}
